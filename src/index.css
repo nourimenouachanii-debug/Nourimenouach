@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Bebas+Neue&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bebas Neue", sans-serif;
+  --klm-blue: #00A1DE;
+  --klm-dark: #002741;
+}
+
+:root {
+  --cyan-500: #00C6FF;
+  --bg-admin-card: rgba(11, 26, 36, 0.8);
+}
+
+body {
+  @apply font-sans bg-gray-50 text-[var(--klm-dark)];
+}
+
+/* KLM Styles (User Mode) */
+.user-mode {
+  @apply bg-gray-50 text-[var(--klm-dark)];
+}
+
+.klm-card {
+  @apply bg-white rounded shadow-sm border border-gray-100;
+}
+
+/* Admin Styles (Command Center) */
+.admin-mode {
+  @apply bg-[#070E14] text-white;
+}
+
+.glass-card {
+  background: var(--bg-admin-card);
+  backdrop-filter: blur(12px);
+  @apply rounded border border-white/5;
+}
+
+.admin-glow {
+  box-shadow: 0 0 20px rgba(0, 198, 255, 0.15);
+  border: 1px solid rgba(0, 198, 255, 0.3);
+}
+
+.cyan-text { color: var(--cyan-500); }
+.cyan-bg { background-color: var(--cyan-500); }
+
+.bebas {
+  font-family: 'Bebas Neue', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}

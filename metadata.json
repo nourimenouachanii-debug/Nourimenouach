@@ -1,0 +1,6 @@
+{
+  "name": "KLM Brand Management System",
+  "description": "Admin Intelligence Layer for KLM Brand Management Dashboard",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["ai-powered-insights", "data-visualization"]
+}
